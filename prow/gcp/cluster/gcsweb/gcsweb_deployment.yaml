@@ -33,7 +33,8 @@ spec:
         # Upstream registry.k8s.io/gcsweb:v1.1.0 predates S3 support
         # (kubernetes/test-infra#31241). Use the staging image until a newer tag
         # is published to registry.k8s.io.
-        image: gcr.io/k8s-staging-test-infra/gcsweb:v20260325-0ac3b4d79f
+        # Keep in sync with prow/aws/cluster/gcsweb_deployment image.
+        image: gcr.io/k8s-staging-test-infra/gcsweb:v20260729-f66136c16c
         # Upstream gcsweb refuses to serve buckets from different storage
         # providers (gs:// + s3://) in the same process, so all -b entries
         # must be R2.
